@@ -27,7 +27,7 @@ class _Algilayici implements CihazAlgilayici {
 Future<void> _fontYukle(String aile, List<String> dosyalar) async {
   final y = FontLoader(aile);
   for (final f in dosyalar) {
-    if (File(f).existsSync()) y.addFont(Future.value(ByteData.sublistView(File(f).readAsBytesSync())));
+    y.addFont(Future.value(ByteData.sublistView(File(f).readAsBytesSync())));
   }
   await y.load();
 }
@@ -37,8 +37,9 @@ void main() {
 
   // Test ortamının varsayılan yazı tipi (Ahem) çok geniş olduğundan gerçek yazı tipi yüklenir.
   setUpAll(() async {
-    const w = r'C:\Windows\Fonts';
-    await _fontYukle('Roboto', ['$w\\segoeui.ttf', '$w\\seguisb.ttf', '$w\\segoeuib.ttf']);
+    // Flutter'ın yanında gelen dosyalar her işletim sisteminde aynıdır.
+    final k = '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts';
+    await _fontYukle('Roboto', ['$k/Roboto-Regular.ttf', '$k/Roboto-Medium.ttf', '$k/Roboto-Bold.ttf']);
   });
 
   late Directory gecici;
