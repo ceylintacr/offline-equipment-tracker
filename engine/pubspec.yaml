@@ -1,0 +1,7 @@
+name: sync_engine
+description: Sync rules of the equipment tracker, independent of the interface.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.0.0

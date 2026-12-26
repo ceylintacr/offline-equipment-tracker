@@ -1,0 +1,7 @@
+__pycache__/
+.dart_tool/
+build/
+*.exe
+.idea/
+*.iml
+app/tool/out/

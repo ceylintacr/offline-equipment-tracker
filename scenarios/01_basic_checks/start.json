@@ -1,0 +1,28 @@
+{
+  "ayarlar": { "pil_esigi": 25, "mobil_paket": 3, "ilk_bekleme_sn": 4, "en_fazla_bekleme_sn": 30 },
+  "roller": {
+    "STAJYER": { "en_fazla_ekipman": 1 },
+    "OGRENCI": { "en_fazla_ekipman": 2 },
+    "UZMAN": { "en_fazla_ekipman": 3 }
+  },
+  "kullanicilar": [
+    { "id": "k1", "ad": "Ali Yılmaz", "rol": "STAJYER" },
+    { "id": "k2", "ad": "Elif Şahin", "rol": "OGRENCI" },
+    { "id": "k3", "ad": "Can Öztürk", "rol": "UZMAN" }
+  ],
+  "ekipmanlar": [
+    { "id": "OSC12", "ad": "Dijital osiloskop" },
+    { "id": "PI4", "ad": "Raspberry Pi 4" },
+    { "id": "KAM2", "ad": "Termal kamera" },
+    { "id": "E1", "ad": "STM32 geliştirme kartı" }
+  ],
+  "malzemeler": [
+    { "id": "LEHIM", "ad": "Lehim teli", "stok": 3 },
+    { "id": "SD", "ad": "microSD kart", "stok": 0 }
+  ],
+  "cihazlar": [
+    { "id": "BODRUM", "no": 2, "ad": "Bodrum kat elektronik laboratuvarı tableti" },
+    { "id": "ZEMIN", "no": 1, "ad": "Zemin kat gömülü sistemler tableti" },
+    { "id": "CATI", "no": 3, "ad": "Çatı katı robotik laboratuvarı tableti" }
+  ]
+}

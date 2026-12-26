@@ -1,0 +1,27 @@
+{
+  "ayarlar": { "pil_esigi": 30, "mobil_paket": 2, "ilk_bekleme_sn": 3, "en_fazla_bekleme_sn": 20 },
+  "roller": {
+    "STAJYER": { "en_fazla_ekipman": 1 },
+    "OGRENCI": { "en_fazla_ekipman": 2 },
+    "UZMAN": { "en_fazla_ekipman": 3 }
+  },
+  "kullanicilar": [
+    { "id": "k1", "ad": "Ali Yılmaz", "rol": "STAJYER" },
+    { "id": "k2", "ad": "Elif Şahin", "rol": "OGRENCI" },
+    { "id": "k3", "ad": "Can Öztürk", "rol": "UZMAN" }
+  ],
+  "ekipmanlar": [
+    { "id": "OSC12", "ad": "Dijital osiloskop" },
+    { "id": "PI4", "ad": "Raspberry Pi 4" },
+    { "id": "KAM2", "ad": "Termal kamera" },
+    { "id": "E1", "ad": "STM32 geliştirme kartı" }
+  ],
+  "malzemeler": [
+    { "id": "LEHIM", "ad": "Lehim teli", "stok": 3 },
+    { "id": "SD", "ad": "microSD kart", "stok": 0 }
+  ],
+  "cihazlar": [
+    { "id": "T1", "no": 1, "ad": "Zemin kat tableti" },
+    { "id": "T2", "no": 2, "ad": "Bodrum kat tableti (mobil veri)" }
+  ]
+}

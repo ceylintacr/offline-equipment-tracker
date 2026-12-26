@@ -1,0 +1,11 @@
+name: sync_server
+description: Small HTTP server around the sync engine.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  sync_engine:
+    path: ../engine
